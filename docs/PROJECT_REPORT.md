@@ -6,10 +6,10 @@
 **Guide:** [Add name]  
 **Submission date:** [Add date]
 
-**Live application:** [LIVE_APP_URL — to be supplied]  
-**GitHub repository:** [GITHUB_REPOSITORY_URL — to be supplied]
+**Live application:** https://trafficmanag.streamlit.app/  
+**GitHub repository:** https://github.com/AashitaSharma/Traffic_managment_HCL
 
-> The live application URL is for a deployed *software demo*, not a connection to physical traffic signals. The links above have not yet been provided or verified.
+> The live application URL is for a deployed *software demo*, not a connection to physical traffic signals. These links were supplied by the project owner and have not been independently verified.
 
 ## Abstract
 
@@ -138,7 +138,7 @@ From the project directory, create a Python virtual environment, install `requir
 - [Streamlit documentation](https://docs.streamlit.io/)
 - [Ultralytics documentation](https://docs.ultralytics.com/)
 - [OpenCV documentation](https://docs.opencv.org/)
-- Project source: [GITHUB_REPOSITORY_URL — to be supplied]
-- Online demo: [LIVE_APP_URL — to be supplied]
+- Project source: https://github.com/AashitaSharma/Traffic_managment_HCL
+- Online demo: https://trafficmanag.streamlit.app/
 
-**To complete before submission:** add the student/college details and the live and GitHub URLs; verify both links; confirm permission and attribution for the road photographs if publishing the screenshots.
+**To complete before submission:** add the student/college details; verify both links; confirm permission and attribution for the road photographs if publishing the screenshots.
