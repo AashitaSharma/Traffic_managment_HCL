@@ -13,7 +13,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-On macOS/Linux, activate with `source .venv/bin/activate`. The first analysis downloads `yolo11n.pt` from Ultralytics, requiring internet access; later runs use the cached local weights. CPU inference works without a GPU but can be slow for large images. Streamlit Community Cloud can install `requirements.txt` directly; select Python 3.11 and set `app.py` as the entry point. `opencv-python-headless` avoids desktop GUI system-library requirements. If your host's OpenCV wheel still requires it, install `libgl1`.
+On macOS/Linux, activate with `source .venv/bin/activate`. The first analysis downloads `yolo11n.pt` from Ultralytics, requiring internet access; later runs use the cached local weights. CPU inference works without a GPU but can be slow for large images. Streamlit Community Cloud can install `requirements.txt` directly; select **Python 3.11** (rather than 3.14) and set `app.py` as the entry point. Keep `packages.txt` at the deployed repository root: it installs Linux libraries required if an OpenCV wheel imports `libGL.so.1` (Ultralytics can install the regular OpenCV package alongside the headless one). Commit and push both files, then reboot/redeploy the app so the system packages are installed. For deployments outside Streamlit Community Cloud, install `libgl1` and `libglib2.0-0` through the host OS package manager.
 
 ## Usage
 
